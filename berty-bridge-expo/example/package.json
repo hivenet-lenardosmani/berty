@@ -10,7 +10,7 @@
     "web": "expo start --web"
   },
   "dependencies": {
-    "expo": "~53.0.9",
+    "expo": "~55.0.9",
     "protobufjs": "^6.11.4",
     "react": "19.0.0",
     "react-native": "0.79.2"
